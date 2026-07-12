@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+pydantic-settings
+python-dotenv
+
+# Add these when you start the actual auth work:
+# python-jose[cryptography]   # JWT signing/verification
+# passlib[bcrypt]             # password hashing (teammate's email/password flow)
+# authlib                     # Google/GitHub OAuth
+# httpx                       # needed by authlib for HTTP calls
